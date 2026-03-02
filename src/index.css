@@ -1,0 +1,18 @@
+/* src/index.css */
+:root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: block; /* เปลี่ยนจาก flex เป็น block เพื่อให้กางออกปกติ */
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+#root {
+  width: 100%;
+}

@@ -1,0 +1,9 @@
+.product-container {
+  display: grid;
+  /* กำหนดให้มี 5 คอลัมน์ ขนาดเท่ากัน */
+  grid-template-columns: repeat(5, 1fr); 
+  /* ระยะห่างระหว่างการ์ดสินค้า */
+  gap: 20px; 
+  padding: 20px;
+  justify-items: center; /* จัดให้การ์ดอยู่ตรงกลางคอลัมน์ */
+}

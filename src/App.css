@@ -1,0 +1,114 @@
+header {
+  width: 100%;
+  background-color: #fff;
+  padding: 10px 40px; 
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  border-bottom: 1px solid #ddd; 
+}
+
+header .nav-container {
+  display: flex;
+  align-items: center;
+  list-style: none; 
+  margin: 0;
+  padding: 0;
+}
+
+
+header .nav-container li a {
+  text-decoration: none; 
+  color: #333;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+header .cart-icon {
+  margin-left: 20px;
+}
+
+main {
+  width: 100%;
+  display: flex; 
+  background-color: #fbc7c7; 
+  min-height: 100vh; 
+  color: #fff;
+  padding: 40px;
+  justify-content: space-between; 
+  align-items: center; 
+}
+
+main .cake-text {
+  flex: 1; 
+}
+
+main .cake-text h1 {
+  font-size: 8rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+main .cake-image {
+  flex: 1;
+  display: flex;
+  justify-content: center; 
+}
+
+
+main .cake-image img {
+  max-width: 100%;
+  border-radius: 50%; 
+}
+
+footer {
+  width: 100%;
+  display: flex; 
+  background-color: #fff;
+  justify-content: space-between; 
+  padding: 40px;
+}
+
+footer .app-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+footer .app-container li a {
+  text-decoration: none; 
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #fff;
+  box-sizing: border-box; 
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 20px;
+  padding: 40px 80px;
+}
+
+.app-container {
+  max-width: 100vw;
+  overflow-x: hidden; /* ป้องกันการเลื่อนออกข้าง */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+footer, .footer-container {
+  width: 100%;
+  padding: 40px 10%; /* บีบเนื้อหาเข้ามาจากขอบ 10% */
+  box-sizing: border-box; /* สำคัญมาก: เพื่อไม่ให้ padding ไปเพิ่มความกว้างไฟล์ */
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap; /* ถ้าจอเล็กให้เนื้อหาลงมาบรรทัดใหม่ ไม่ดันออกข้าง */
+}
